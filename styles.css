@@ -85,6 +85,24 @@ footer {
     margin-top: auto;
 }
 
+/* Menu colapsado: fundo verde escuro e links brancos sempre visíveis */
+.navbar-collapse {
+    background-color: #198754;
+    border-radius: 0.25rem;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+    color: #e8f5e9 !important;
+    text-decoration: underline;
+}
+
 /* Melhoria na legibilidade de textos em telas pequenas */
 @media (max-width: 576px) {
     h1 {
