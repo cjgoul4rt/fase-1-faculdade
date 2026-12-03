@@ -1,64 +1,65 @@
-# PetShop Amigo Fiel - Fase 1
+---
+font: Calibri
+headingFont: Arial
+fontSize: 12
+headingSize: 16
+lineSpacing: 1.5
+paragraphSpacing: 12
+align: justify
+titleAlign: center
+---
 
-Projeto desenvolvido para a disciplina Fundamentos de Sistemas Web, do curso de Análise e Desenvolvimento de Sistemas (ADS).
+# PetShop Amigo Fiel - Fase 2
 
-## Sobre o projeto
+Sistema web desenvolvido para a disciplina **Fundamentos de Sistemas Web**, do curso de **Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)**.
 
-O projeto é um site para o petshop Amigo Fiel, formado por quatro páginas HTML ligadas por um menu de navegação.
+## Resumo da Solução
 
-A página inicial apresenta o petshop. A página de produtos mostra itens divididos em três categorias: acessórios, rações não perecíveis e produtos de higiene e limpeza. A página de serviços apresenta as opções de banho e tosa, com ou sem tele-busca. A última página é destinada ao contato e possui um formulário.
+O projeto consiste em um site estático para o PetShop Amigo Fiel, composto por cinco páginas HTML interligadas. Na Fase 2, o sistema recebeu melhorias visuais com CSS e Bootstrap, interatividade com JavaScript, carrossel de imagens, formulário de cadastro de cliente e pet, agendamento de serviços e recursos de acessibilidade.
 
-## Tecnologias utilizadas
+## Decisões Técnicas
 
-O site foi desenvolvido somente com HTML5. Não foram utilizados CSS, Bootstrap ou JavaScript.
+- **HTML5 semântico**: uso de `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`, `<fieldset>` e `<legend>`.
+- **Bootstrap 5.3 via CDN**: utilizado para responsividade, menu colapsável, carrossel, cards e formulários.
+- **CSS personalizado**: arquivo `css/style.css` com ajustes de cores, foco visível, skip link e responsividade.
+- **JavaScript externo**: arquivo `js/script.js` com relógio ao vivo, cálculo de valor estimado, validação de data e feedback de formulários.
+- **Separação de responsabilidades**: HTML, CSS e JavaScript em arquivos distintos.
+- **Imagens via placeholder**: serviço `placehold.co` para ilustrar produtos e carrossel sem dependência de arquivos locais.
+- **Acessibilidade**: skip link, textos alternativos descritivos, labels associados, foco visível e mensagens com `aria-live`.
 
-As páginas foram separadas de acordo com seu conteúdo. Também foram utilizadas tags semânticas do HTML, como `<header>`, `<nav>`, `<main>`, `<section>` e `<footer>`.
+## Estrutura do Projeto
 
-As informações dos produtos e serviços foram organizadas em tabelas. Para as imagens, foi utilizado o serviço `placehold.co`, que carrega imagens de exemplo pela internet.
-
-## Estrutura dos arquivos
-
-```text
-petshop-amigo-fiel/
+```
+fase-1-faculdade/
+├── ajuda.txt
+├── cadastro-agendamento.html
+├── contato.html
 ├── index.html
 ├── produtos.html
-├── servicos.html
-├── contato.html
-├── ajuda.txt
-└── README.md
+├── README.md
+├── routes.js
+├── serviços.htl
+└── styles.css
 ```
 
-## Como executar
+## Instruções de Execução
 
-1. Baixe os arquivos do projeto.
-2. Mantenha todos os arquivos na mesma pasta.
-3. Abra o arquivo `index.html` em um navegador.
-4. Utilize o menu para acessar as outras páginas.
+1. Faça o download de todos os arquivos e pastas do projeto.
+2. Mantenha a estrutura de pastas original.
+3. Abra o arquivo `index.html` em um navegador web (Google Chrome, Firefox, Edge etc.).
+4. Utilize o menu de navegação para acessar as demais páginas.
 
-É necessário estar conectado à internet para carregar as imagens.
+> **Nota:** é necessária conexão com a internet para o carregamento do Bootstrap e das imagens placeholder.
 
-## Requisitos atendidos
+## Requisitos da Fase 2 Atendidos
 
-| Requisito | Situação |
-|---|---|
-| Cabeçalho com informações do petshop e menu | Atendido |
-| Página inicial com apresentação do petshop | Atendido |
-| Página de produtos com três categorias | Atendido |
-| Mínimo de dois produtos por categoria | Atendido (três por categoria) |
-| Foto, descrição e valor dos produtos | Atendido |
-| Página de serviços de banho e tosa | Atendido |
-| Descrição, valor e informação sobre tele-busca | Atendido |
-| Rodapé com contato e autoria | Atendido |
-| Uso apenas de HTML, sem CSS e JavaScript | Atendido |
-| Arquivo de ajuda com descrição das funcionalidades | Atendido |
-
-## Pendências
-
-Não foram identificadas pendências para esta fase.
-
-## Autor
-
-Nome: Cleiton Júnior da Luz Goulart  
-Curso: Tecnologia em Análise e Desenvolvimento de Sistemas
-Disciplina: Fundamentos de Sistemas Web  
-Ano: 2026
+| Requisito | Status |
+|-----------|--------|
+| Integração com CSS/Bootstrap e JavaScript | ✅ Atendido |
+| Carrossel de imagens com Bootstrap | ✅ Atendido |
+| Função temporal JavaScript (relógio) | ✅ Atendido |
+| Formulário de cadastro de cliente e pet | ✅ Atendido |
+| Agendamento com escolha de serviço e modalidade | ✅ Atendido |
+| Uso de calendário e horário para agendamento | ✅ Atendido |
+| Acessibilidade (alt, labels, foco, skip link) | ✅ Atendido |
+| Ajuda e README atualizados | ✅ Atendido |

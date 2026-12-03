@@ -3,84 +3,108 @@
 ================================================================================
 
 Este arquivo descreve as funcionalidades do sistema web desenvolvido para o
-PetShop Amigo Fiel, como parte da Fase 1 do projeto da disciplina de
+PetShop Amigo Fiel, como parte da Fase 2 do projeto da disciplina de
 Fundamentos de Sistemas Web.
 
 --------------------------------------------------------------------------------
 1. ESTRUTURA DO SISTEMA
 --------------------------------------------------------------------------------
 
-O sistema é composto por quatro páginas HTML interligadas:
+O sistema é composto por cinco páginas HTML interligadas:
 
-- index.html     : Página inicial com apresentação do petshop.
-- produtos.html  : Página com a visualização dos produtos por categoria.
-- servicos.html  : Página com os serviços oferecidos e valores.
-- contato.html   : Página com informações de contato e formulário.
+- index.html                : Página inicial com apresentação do petshop e
+                              carrossel de imagens.
+- produtos.html             : Página com produtos organizados por categorias.
+- servicos.html             : Página com serviços de banho e tosa, com ou sem
+                              tele-busca.
+- cadastro-agendamento.html : Página para cadastro do cliente, cadastro do pet
+                              e agendamento de serviços.
+- contato.html              : Página com informações de contato e formulário.
 
-Todas as páginas possuem:
-- Cabecalho (header) com o nome do petshop e menu de navegacao.
-- Corpo (body) com o conteudo especifico de cada pagina.
-- Rodape (footer) com informacoes de contato, autoria e direitos autorais.
+Pastas auxiliares:
+
+- css/style.css : folha de estilos personalizada.
+- js/script.js  : funções JavaScript para relógio, validações e cálculos.
 
 --------------------------------------------------------------------------------
 2. FUNCIONALIDADES
 --------------------------------------------------------------------------------
 
-2.1 Navegacao
-- O menu de navegacao esta presente em todas as paginas.
-- Permite acessar as paginas: Inicio, Produtos, Servicos e Contato.
-- Os links sao relativos, funcionando dentro da mesma pasta do projeto.
+2.1 Navegação
+- Menu responsivo presente em todas as páginas.
+- Permite acessar: Início, Produtos, Serviços, Cadastro e Agendamento, Contato.
+- Os links são relativos, funcionando dentro da mesma pasta do projeto.
 
-2.2 Produtos
-- A pagina produtos.html exibe os produtos organizados em tres categorias:
-  * Acessorios: roupa de inverno, brinquedo interativo, cama acolchoada.
-  * Racoes nao pereciveis: racao para cao adulto, racao para gato adulto,
-    racao para filhotes.
-  * Higiene e Limpeza: tapete higienico, fralda descartavel, shampoo
-    hipoalergenico.
-- Cada produto e apresentado com foto, descricao e valor.
+2.2 Página Inicial (index.html)
+- Apresenta o nome, slogan e data/hora atualizadas a cada segundo.
+- Contém um carrossel de imagens com controles e indicadores do Bootstrap.
+- Exibe destaques de produtos em uma tabela responsiva.
+- Destaca os serviços de banho e tosa.
 
-2.3 Servicos
-- A pagina servicos.html exibe os servicos de banho e tosa.
-- Sao apresentadas as seguintes opcoes:
-  * Banho
-  * Banho com Tele-busca
-  * Banho e Tosa
-  * Banho e Tosa com Tele-busca
-- Cada servico possui descricao, indicacao de tele-busca (sim ou nao) e valor.
+2.3 Produtos (produtos.html)
+- Produtos organizados em três categorias: Acessórios, Rações Não Perecíveis
+  e Higiene e Limpeza.
+- Cada produto é apresentado em um card com imagem, descrição e valor.
 
-2.4 Contato
-- A pagina contato.html exibe informacoes de contato do petshop.
-- Possui um formulario para envio de mensagens.
-- O formulario inclui campos de nome, e-mail, telefone, assunto e mensagem.
+2.4 Serviços (servicos.html)
+- Exibe os serviços de banho e banho e tosa, com ou sem tele-busca.
+- Apresenta descrição, indicação de tele-busca e valor em tabela.
+- Explica o funcionamento da tele-busca.
+
+2.5 Cadastro e Agendamento (cadastro-agendamento.html)
+- Formulário de cadastro do cliente: nome, CPF, sexo, telefone, e-mail e
+  endereço.
+- Formulário de cadastro do pet: nome, raça, idade e tipo de animal.
+- Agendamento: escolha entre banho ou banho e tosa; escolha entre entrega
+  do pet no local ou tele-busca; seleção de data e horário.
+- Cálculo automático do valor estimado com base no serviço e modalidade.
+- Validação simples que impede a seleção de datas passadas.
+- Atenção: o formulário é apenas demonstrativo. Não armazena nem envia
+  dados para servidor.
+
+2.6 Contato (contato.html)
+- Exibe informações de contato do petshop em tabela.
+- Possui formulário para envio de mensagem.
+- Campos: nome, e-mail, telefone, assunto e mensagem.
+- O envio é simulado, pois não há backend.
 
 --------------------------------------------------------------------------------
 3. TECNOLOGIAS UTILIZADAS
 --------------------------------------------------------------------------------
 
-- HTML5: linguagem de marcacao para estruturacao das paginas.
-- Imagens placeholder: geradas pelo servico placehold.co para ilustrar os
-  produtos sem a necessidade de arquivos de imagem locais.
-
-Observacoes:
-- Nao foi utilizado CSS nem JavaScript nesta fase, conforme determinado no
-  enunciado do projeto.
-- O layout e basico e sem customizacao visual.
+- HTML5 para estruturação das páginas.
+- CSS3 para customização visual.
+- Bootstrap 5.3 para responsividade, menu, carrossel e componentes.
+- JavaScript para relógio ao vivo, cálculo de valores, validações e feedback.
+- Imagens placeholder do serviço placehold.co.
 
 --------------------------------------------------------------------------------
-4. COMO EXECUTAR
+4. ACESSIBILIDADE
 --------------------------------------------------------------------------------
 
-1. Baixe todos os arquivos do projeto.
-2. Mantenha os arquivos na mesma pasta/diretorio.
-3. Clique duas vezes no arquivo index.html ou abra-o em um navegador web.
-4. Navegue pelas paginas utilizando o menu superior.
+- Link "Pular para o conteúdo principal" no início de cada página.
+- Imagens com texto alternativo descritivo.
+- Rótulos (labels) associados a todos os campos de formulário.
+- Foco visível nos elementos interativos.
+- Indicadores e controles acessíveis no carrossel.
+- Mensagens de erro e confirmação em texto, com aria-live.
 
 --------------------------------------------------------------------------------
-5. AUTORIA
+5. COMO EXECUTAR
+--------------------------------------------------------------------------------
+
+1. Baixe todos os arquivos e pastas do projeto.
+2. Mantenha a estrutura de pastas original.
+3. Abra o arquivo index.html em um navegador web.
+4. Navegue pelas páginas pelo menu superior.
+5. É necessária conexão com a internet para carregar o Bootstrap e as
+   imagens placeholder.
+
+--------------------------------------------------------------------------------
+6. AUTORIA
 --------------------------------------------------------------------------------
 
 Autor: Cleiton Júnior da Luz Goulart
-Curso: Tecnologia em Analise e Desenvolvimento de Sistemas (ADS)
+Curso: Tecnologia em Análise e Desenvolvimento de Sistemas
 Disciplina: Fundamentos de Sistemas Web
 Ano: 2026

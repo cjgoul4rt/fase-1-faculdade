@@ -1,109 +1,122 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
+<head><script src="https://myhub.ia.br/canvas-vendor/tailwind.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o PetShop Amigo Fiel">
     <title>PetShop Amigo Fiel - Contato</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
 
     <header>
-        <h1>PetShop Amigo Fiel</h1>
-        <p>Cuidando do seu melhor amigo com carinho e dedicação</p>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="produtos.html">Produtos</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">PetShop Amigo Fiel</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cadastro-agendamento.html">Cadastro e Agendamento</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contato.html" aria-current="page">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>Entre em Contato</h2>
-            <p>
-                Fale conosco para tirar dúvidas, agendar serviços ou obter informações 
-                sobre nossos produtos. Nossa equipe está pronta para atendê-lo.
-            </p>
+    <main id="conteudo-principal" class="container my-4">
+        <section class="text-center mb-4">
+            <h1>Entre em Contato</h1>
+            <p class="lead">Fale conosco para tirar dúvidas, agendar serviços ou obter informações</p>
+            <div id="relogio" class="badge bg-primary fs-6" aria-live="polite">Carregando data e hora...</div>
         </section>
 
-        <section>
-            <h2>Informações de Contato</h2>
-            
-            <table border="1">
-                <tr>
-                    <th>Canal</th>
-                    <th>Informação</th>
-                </tr>
-                <tr>
-                    <td>Endereço</td>
-                    <td>Rua dos Bichinhos, 123 - Eldorado do Sul, RS</td>
-                </tr>
-                <tr>
-                    <td>Telefone</td>
-                    <td>(51) 99999-9999</td>
-                </tr>
-                <tr>
-                    <td>E-mail</td>
-                    <td>contato@amigofielpetshop.com.br</td>
-                </tr>
-                <tr>
-                    <td>Horário de Funcionamento</td>
-                    <td>Segunda a Sábado, das 08h às 18h</td>
-                </tr>
-            </table>
-        </section>
+        <section class="row g-4">
+            <div class="col-md-6">
+                <h2>Informações de Contato</h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <caption class="visually-hidden">Informações de contato do PetShop Amigo Fiel</caption>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Endereço</th>
+                                <td>Rua dos Bichinhos, 123 - Eldorado do Sul, RS</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Telefone</th>
+                                <td>(51) 99999-9999</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">E-mail</th>
+                                <td>contato@amigofielpetshop.com.br</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Horário</th>
+                                <td>Segunda a Sábado, das 08h às 18h</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
 
-        <section>
-            <h2>Formulário de Contato</h2>
-            <p>Preencha o formulário abaixo e retornaremos o mais breve possível:</p>
-            
-            <form action="#" method="post">
-                <p>
-                    <label for="nome">Nome completo:</label><br>
-                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
-                </p>
-                <p>
-                    <label for="email">E-mail:</label><br>
-                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
-                </p>
-                <p>
-                    <label for="telefone">Telefone:</label><br>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999">
-                </p>
-                <p>
-                    <label for="assunto">Assunto:</label><br>
-                    <select id="assunto" name="assunto">
-                        <option value="duvida">Dúvida</option>
-                        <option value="agendamento">Agendamento de serviço</option>
-                        <option value="produto">Informação sobre produto</option>
-                        <option value="outro">Outro</option>
-                    </select>
-                </p>
-                <p>
-                    <label for="mensagem">Mensagem:</label><br>
-                    <textarea id="mensagem" name="mensagem" rows="5" cols="40" placeholder="Digite sua mensagem" required></textarea>
-                </p>
-                <p>
-                    <button type="submit">Enviar mensagem</button>
-                </p>
-            </form>
+            <div class="col-md-6">
+                <h2>Formulário de Contato</h2>
+                <p>Preencha o formulário abaixo e retornaremos o mais breve possível:</p>
+                
+                <form id="formContato" action="#" method="post">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome completo:</label>
+                        <input type="text" class="form-control" id="nome" name="nome" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail:</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Digite seu e-mail" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="telefone" class="form-label">Telefone:</label>
+                        <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="(51) 99999-9999">
+                    </div>
+                    <div class="mb-3">
+                        <label for="assunto" class="form-label">Assunto:</label>
+                        <select class="form-select" id="assunto" name="assunto">
+                            <option value="duvida">Dúvida</option>
+                            <option value="agendamento">Agendamento de serviço</option>
+                            <option value="produto">Informação sobre produto</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem:</label>
+                        <textarea class="form-control" id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success">Enviar mensagem</button>
+                </form>
+
+                <div id="mensagemContato" class="mt-3 d-none" role="status" aria-live="polite"></div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <hr>
-        <p><strong>PetShop Amigo Fiel</strong></p>
-        <p>Endereço: Rua dos Bichinhos, 123 - Eldorado do Sul, RS</p>
-        <p>Telefone: (51) 99999-9999 | E-mail: contato@amigofielpetshop.com.br</p>
-        <p>Horário de funcionamento: Segunda a Sábado, das 08h às 18h</p>
-        <p>Autor do site: Cleiton Júnior da Luz Goulart - Curso de Tecnologia em Análise e Desenvolvimento de Sistemas</p>
-        <p>Disciplina: Fundamentos de Sistemas Web</p>
-        <p>&copy; 2026 PetShop Amigo Fiel. Todos os direitos reservados.</p>
+    <footer class="bg-success text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1"><strong>PetShop Amigo Fiel</strong></p>
+            <p class="mb-1">Endereço: Rua dos Bichinhos, 123 - Eldorado do Sul, RS</p>
+            <p class="mb-1">Telefone: (51) 99999-9999 | E-mail: contato@amigofielpetshop.com.br</p>
+            <p class="mb-1">Horário de funcionamento: Segunda a Sábado, das 08h às 18h</p>
+            <p class="mb-1">Autor do site: Cleiton Júnior da Luz Goulart - Tecnologia em Análise e Desenvolvimento de Sistemas</p>
+            <p class="mb-0">Disciplina: Fundamentos de Sistemas Web</p>
+            <p class="mb-0">&copy; 2026 PetShop Amigo Fiel. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
